@@ -31,7 +31,7 @@ Herzlichen Glückwunsch zum neuen Tesla! Dieser Guide führt dich Schritt für S
 
 - [ ] **4. :material-white-balance-sunny: Licht & Scheibenwischer**
   - **Automatik prüfen:** Scheinwerfer auf `AUTO`, Scheibenwischer auf `AUTO` stellen.
-  - **Waschanlagenmodus:** Kurz zeigen, wo er liegt (sperrt Ladeklappe, Wischer und Fenster).
+  - **Waschanlagenmodus:** Kurz zeigen - sperrt Ladeklappe, Wischer und Fenster.
   
 !!! info "Waschanlagenmodus"
     Hilfreich bei allen Arbeiten am Auto außen, Waschanlagen und essenziell für automatische Waschstraßen, die das Auto ziehen.
@@ -41,9 +41,9 @@ Herzlichen Glückwunsch zum neuen Tesla! Dieser Guide führt dich Schritt für S
   - **Dashcam** auf `AUTO` und `Beim Hupen` stellen (USB-Stick ist bei Auslieferung bereits eingesteckt.)
   
 !!! info "Akkuverbrauch Wächter-Modus"
-        Der Wächter-Modus verbraucht beim Parken ca. 5–7 % Akku pro Tag und schaltet sich unter 20 % Akkustand automatisch ab.
+    Der Wächter-Modus verbraucht beim Parken ca. 5–7 % Akku pro Tag und schaltet sich unter 20 % Akkustand automatisch ab.
 
-- [ ] **6. :material-car-hood: Frunk, :material-car-back: Heckklappe & :material-ev-plug-type2: Ladeklappe**
+- [ ] **6. :material-car:: Frunk, :material-car-back: Heckklappe & :material-ev-plug-type2: Ladeklappe**
   - **Kofferraum:** Öffnen und Stopp-Funktion sowie Einstellung der Öffnungshöhe zeigen. Einstellen und durch Drücken und Halten der Taste speichern bis ein Signalton ertönt (Am Display bestätigen ob das nur für diesen Standort gelten soll).
   - **Frunk schließen:** Mit beiden Handflächen links und rechts neben dem Tesla-Emblem sanft herunterdrücken.
   - **Inhalt kontrollieren:** Warndreieck, Verbandskasten, Warnweste und Ladekabel (Typ 2 ) prüfen.
@@ -52,10 +52,10 @@ Herzlichen Glückwunsch zum neuen Tesla! Dieser Guide führt dich Schritt für S
 
 - [ ] **7. :material-alert-outline: Notentriegelung (Sicherheitscheck)**
   - **Vordertüren:** Hebel direkt vor den Fensterschaltern nach oben ziehen.
-  - **Fondtüren** (bei den meisten neueren Modellen): Matte im Türfach entfernen → Abdeckung abziehen → Seilzug nach vorne ziehen.
+  - **Fondtüren**: Matte im Türfach entfernen → Abdeckung abziehen → Seilzug nach vorne ziehen.
 
 !!! warning "Nur im echten Notfall verwenden"
-        Beim mechanischen Öffnen senkt sich die Seitenscheibe nicht automatisch ab – Scheibe oder Zierleiste können beschädigt werden.
+    Beim mechanischen Öffnen senkt sich die Seitenscheibe nicht automatisch ab – Scheibe oder Zierleiste können beschädigt werden.
 
 - [ ] **8. :material-lightning-bolt: Aufladen**
   - **Ladelimit** einstellen: Täglich 80 % (bei NMC-Akkus). Bei LFP-Akkus (Standard Range) darf dauerhaft 100 % geladen werden.
@@ -80,20 +80,26 @@ Herzlichen Glückwunsch zum neuen Tesla! Dieser Guide führt dich Schritt für S
   - **Kameras:** Umschaltung auf dem Display (Vorne/Hinten) und Frontkamerareinigung.
   - **Fahrassistenten:** Lichthupe und Tempomat/Autopilot-Aktivierung, Geschwindigkeitseinstellung verinnerlichen.
 
-- [ ] **11. :material-music: Audio Einstellungen & Quellen**
-  - Medien-Player öffnen (App-Launcher oder Lautstärke-Leiste unten).
-  - Equalizer / Ton: Bass, Mitten, Höhen, Subwoofer (bei Premium-Audio zusätzlich Immersive Sound).
-  - Balance (Mittelpunkt des Sounds verschieben).
-  - Optionen: Explicit Content, DJ-Commentary, Mobile Control erlauben.
+- [ ] **11. :material-fan: Klima & Innenraum**
+  - **Luftstrom & Modus:** Luftstrom-Steuerung über das Display (Wischgesten für Richtung/Teilung) sowie `AUTO`- oder manueller Modus.
+  - **Sitz- & Lenkradklimatisierung:** Lenkradheizung sowie Sitzheizung/-lüftung (je nach Modell) direkt über die untere Leiste oder auf `AUTO` stellen.
+  - **Überhitzungsschutz (*Cabin Overheat Protection*):** `Ein` / `Nur Lüfter` / `Aus` – schützt den Innenraum bei starker Hitze (läuft max. 12 Stunden oder bis 20 % Akkustand).
+  - **Standklimatisierung (*Hunde-* & *Camp-Modus*):** Kurz zeigen (*Klima-Menü > Halten / Hund / Camp*) – Bildschirm zeigt innen die Temperatur an und der Status lässt sich über die Tesla App überwachen.
 
-- [ ] **12. :material-monitor: Display**
+- [ ] **12. :material-music: Audio Einstellungen & Quellen**
+  - **Medien-Player** öffnen (App-Launcher oder Lautstärke-Leiste unten).
+  - **Equalizer / Ton** Bass, Mitten, Höhen, Subwoofer (bei Premium-Audio zusätzlich Immersive Sound).
+  - **Balance** (Mittelpunkt des Sounds verschieben).
+  - **Optionen** Explicit Content, DJ-Commentary, Mobile Control erlauben.
+
+- [ ] **13. :material-monitor: Display** 
   - **Display:** Kontrast (Hell/Dunkel) anpassen. Reifendruck-Einheit **`BAR`** kontrollieren. Energieanzeige nach Wunsch auf **`%`** oder **`km`** (= Reichweite) stellen.
   - **`Joe Mode`** aktivieren (*Fahrzeug > Sicherheit*): Signaltöne werden leiser – ideal für Familien.
 
-- [ ] **13. :material-car: Dynamik**
-  - **LÄSSIG** oder **STANDARD** einstellen. LÄSSIG wird auch im Winter empfohlen, da Batterie dann nicht für max. Leistung vorbereitet wird und mehr Heizenergie für den Innenraum zur Verfügung steht.
+- [ ] **14. :material-car: Dynamik**
+  - **LÄSSIG** oder **STANDARD** einstellen. `LÄSSIG` wird auch im Winter empfohlen, da Batterie dann nicht für max. Leistung vorbereitet wird und mehr Heizenergie für den Innenraum zur Verfügung steht.
   
-- [ ] **14. :material-download: Software & Trip-Bordcomputer**
+- [ ] **15. :material-download: Software & Trip-Bordcomputer**
   - **Software:** Fahrzeugname vergeben und speichern. Kennzeichen und Fahrzeugfarbe im Avatar änderbar.
   - **Trips:** Einen neuen Bordcomputer-Eintrag namens **„GESAMT“** anlegen.
   
@@ -104,8 +110,8 @@ Herzlichen Glückwunsch zum neuen Tesla! Dieser Guide führt dich Schritt für S
 
 ## 💡 Allgemeine Hinweise
 
-- **Premium-Konnektivität:** Ist ab Übergabe **4 Wochen kostenlos inklusive** (Live-Verkehrsdaten, Spotify, Satellite-Maps, Video-Streaming). Danach optional für 9,99 € / Monat über die Tesla App buchbar.
 - **Weitere Fahrer einladen:** In der Tesla App unter *Fahrzeug verwalten > Fahrer hinzufügen* den Einladungslink einfach per Messenger versenden. Profile (Sitz, Spiegel, Audio-Vorlieben) kommen cloud-basiert mit.
+- **Premium-Konnektivität:** Ist ab Übergabe **4 Wochen kostenlos inklusive** (Live-Verkehrsdaten, Spotify, Satellite-Maps, Video-Streaming). Danach optional für 9,99 € / Monat über die Tesla App buchbar.
 - **Software-Updates:** Regelmäßig prüfen und idealerweise nachts über WLAN installieren.
 - **Offizielles Handbuch:** Im Auto unter App-Launcher → Manual jederzeit verfügbar.
 
