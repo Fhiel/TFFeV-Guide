@@ -6,7 +6,10 @@ Herzlichen Glückwunsch zum neuen Tesla! Dieser Guide führt dich Schritt für S
 
 ---
 
-## 📱 Phase 1: Smartphone & Profil-Einstellungen
+## ⚡ Quick Guide 
+
+!!! tip "Nur das Wichtigste für den sicheren Start"
+    Diese Punkte sollten bei jeder Übergabe erledigt werden. Alles Weitere kann zu Hause oder am nächsten Supercharger nachgeholt werden.
 
 - [ ] **1. Handyschlüssel & Profil-Verknüpfung**
   - **Handyschlüssel einrichten:** In der Tesla App auf *Handyschlüssel einrichten* tippen und die Keycard kurz auf die Mittelkonsole legen.
@@ -22,28 +25,35 @@ Herzlichen Glückwunsch zum neuen Tesla! Dieser Guide führt dich Schritt für S
     - **Pixel:** Smartphone komplett neu starten.
     - *Fehlgeschlagene Verbindung:* Vorgang erneut starten (mehrere Versuche).
   
----
+- [ ] **3. :material-toggle-switch: Fahrzeug Sitz, Spiegel & Lenkrad**
+  - Einstellen und im Profil **speichern** (Pop-up oben nicht vergessen!).
 
-## ⚙️ Phase 2: Fahrzeug- & System-Einstellungen
-
-![Home](assets/home.png)
-
-- [ ] **3. Sitz, Spiegel & Lenkrad einstellen**
-  - Fahrersitz, Außenspiegel und Lenkrad anpassen.
-  
-!!! info "Speichern nicht vergessen"
-    Nach allen Einstellungen auf das kleine Pop-up oben im Display achten und immer auf **Speichern** tippen, um die Position fest in deinem Profil zu hinterlegen.
-
-- [ ] **4. Beleuchtung, Wischer & Waschanlagenmodus**
+- [ ] **4. :material-toggle-switch: Fahrzeug Beleuchtung, Wischer & Waschanlagenmodus**
   - **Licht & Wischer:** Scheinwerfer auf `AUTO`, Scheibenwischer auf `AUTO` stellen.
   - **Waschanlage:** Dieser Modus sperrt Ladeklappe, Wischer und Fenster.
   
 !!! info "Waschanlagenmodus"
     Hilfreich bei allen Arbeiten am Auto aussen, Waschanlagen und essenziell für automatische Waschstraßen, die das Auto ziehen.
 
-- [ ] **5. Display & Sicherheit**
+- [ ] **5. SICHERHEIT Wächter-Modus & Dashcam Sicherheit**
+  - Wächter-Modus aktivieren.
+  - Dashcam auf `AUTO` und `Beim Hupen` stellen.
+  - (USB-Stick ist bei Auslieferung bereits eingesteckt.)
+
+- [ ] **6. ⚡AUFLADEN**
+  - **Ladelimit** setzen: Täglich **80 %** (NMC-Akkus) bzw. **100 %** (LFP / Standard Range).
+  - Optional: Ladestrom am Standort prüfen (meist 16 A = 11 kW).
+  - Geplantes Laden / Abfahrtszeit kurz zeigen (App oder Auto).
+
+- [ ] **7. Frunk, Heckklappe & Ladeklappe**
+  - Öffnen und Schließen zeigen.
+  - **Wichtig:** Ladeklappe **niemals manuell** zudrücken – sie schließt automatisch.
+
+- [ ] **8. Notentriegelung**
+  - Mechanischen Hebel an den Vordertüren zeigen (vor den Fensterschaltern nach oben ziehen).
+
+- [ ] **6. Display & Sicherheit**
   - **Display:** Kontrast (Hell/Dunkel) anpassen. Reifendruck-Einheit **`BAR`** kontrollieren. Energieanzeige nach Wunsch auf **`%`** oder **`km`** (= Reichweite) stellen.
-  - **Sicherheit:** Wächter-Modus (Sentry) und Dashcam **`AUTO`** und **`Beim Hupen`** aktivieren. ![Dashcam](assets/dashcam.png)
   - **`Joe Mode`** aktivieren (*Fahrzeug > Sicherheit*): Signaltöne werden leiser – ideal für Familien.
   
 !!! info "Wächter-Modus"
