@@ -43,11 +43,11 @@ Herzlichen Glückwunsch zum neuen Tesla! Dieser Guide führt dich Schritt für S
 !!! info "Akkuverbrauch Wächter-Modus"
     Der Wächter-Modus verbraucht beim Parken ca. 5–7 % Akku pro Tag und schaltet sich unter 20 % Akkustand automatisch ab.
 
-- [ ] **6. :material-car:: Frunk, :material-car-back: Heckklappe & :material-ev-plug-type2: Ladeklappe**
+- [ ] **6. :material-car: Frunk, :material-car-back: Heckklappe & :material-ev-plug-type2: Ladeklappe**
   - **Kofferraum:** Öffnen und Stopp-Funktion sowie Einstellung der Öffnungshöhe zeigen. Einstellen und durch Drücken und Halten der Taste speichern bis ein Signalton ertönt (Am Display bestätigen ob das nur für diesen Standort gelten soll).
   - **Frunk schließen:** Mit beiden Handflächen links und rechts neben dem Tesla-Emblem sanft herunterdrücken.
-  - **Inhalt kontrollieren:** Warndreieck, Verbandskasten, Warnweste und Ladekabel (Typ 2 ) prüfen.
-  - **Ladeklappe:** **niemals manuell** zudrücken – sie schließt automatisch!
+  - **Inhalt kontrollieren:** Warndreieck, Verbandskasten, Warnweste und Ladekabel prüfen.
+  - **Ladeklappe:** **Niemals manuell** zudrücken – sie schließt automatisch!
 
 
 - [ ] **7. :material-alert-outline: Notentriegelung (Sicherheitscheck)**
@@ -87,10 +87,10 @@ Herzlichen Glückwunsch zum neuen Tesla! Dieser Guide führt dich Schritt für S
   - **Standklimatisierung (*Hunde-* & *Camp-Modus*):** Kurz zeigen (*Klima-Menü > Halten / Hund / Camp*) – Bildschirm zeigt innen die Temperatur an und der Status lässt sich über die Tesla App überwachen.
 
 - [ ] **12. :material-music: Audio Einstellungen & Quellen**
-  - **Medien-Player** öffnen (App-Launcher oder Lautstärke-Leiste unten).
-  - **Equalizer / Ton** Bass, Mitten, Höhen, Subwoofer (bei Premium-Audio zusätzlich Immersive Sound).
-  - **Balance** (Mittelpunkt des Sounds verschieben).
-  - **Optionen** Explicit Content, DJ-Commentary, Mobile Control erlauben.
+  - **Medien-Player:** Öffnen (App-Launcher oder Lautstärke-Leiste unten).
+  - **Equalizer / Ton:** Bass, Mitten, Höhen, Subwoofer (bei Premium-Audio zusätzlich Immersive Sound).
+  - **Balance:** (Mittelpunkt des Sounds verschieben).
+  - **Optionen:** Explicit Content, DJ-Commentary, Mobile Control erlauben.
 
 - [ ] **13. :material-monitor: Display** 
   - **Display:** Kontrast (Hell/Dunkel) anpassen. Reifendruck-Einheit **`BAR`** kontrollieren. Energieanzeige nach Wunsch auf **`%`** oder **`km`** (= Reichweite) stellen.
