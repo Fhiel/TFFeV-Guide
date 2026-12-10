@@ -85,8 +85,11 @@ Herzlichen Glückwunsch zum neuen Tesla! Dieser Guide führt dich Schritt für S
   - **Balance:** Mittelpunkt des Sounds verschieben.
   - **Optionen:** Explicit Content, DJ-Commentary, Mobile Control erlauben.
 
-- [ ] **13. :material-monitor: Display** 
+- [ ] **13. :material-monitor: Display & Service** 
   - **Display:** Kontrast (Hell/Dunkel) anpassen. Reifendruck-Einheit **`BAR`** kontrollieren. Energieanzeige nach Wunsch auf **`%`** oder **`km`** (= Reichweite) stellen.
+  - **Reifendruck & RDKS (*Fahrzeug > Service*):** Reifendruck-Einheit unter *Display* auf **`BAR`** prüfen.
+    - *Aktives RDKS (mit BLE-Sensoren):* Zeigt unter *Service* die aktuellen Einzeldrücke aller vier Räder an.
+    - *Passives RDKS (z. B. Model Y Standard):* Zeigt keine Bar-Einzelwerte an. Nach der Übergabe – sowie nach jedem Nachpumpen oder Räderwechsel – unter *Fahrzeug > Service* einmalig **Reifendruck kalibrieren** antippen und anschließend ca. 20 Minuten über 25 km/h fahren, damit die Überwachung aktiv wird.
   - **`Joe Mode`** aktivieren (*Fahrzeug > Sicherheit*): Signaltöne werden leiser – ideal für Familien.
 
 - [ ] **14. :material-car: Dynamik**
