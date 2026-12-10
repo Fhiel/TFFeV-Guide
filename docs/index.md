@@ -10,7 +10,7 @@ Herzlichen Glückwunsch zum neuen Tesla! Dieser Guide führt dich Schritt für S
 ## ⚡ Quick Guide
 
 !!! tip "Nur das Wichtigste für den sicheren Start"
-    Diese Punkte sollten bei jeder Übergabe erledigt werden. Alles Weitere kann zu Hause oder am nächsten Supercharger nachgeholt werden.
+    Diese Punkte erledigen wir direkt bei der Übergabe, damit du sicher vom Hof kommst und nichts fehlt. Alles Weitere folgt entspannt am ersten Supercharger oder zu Hause.
 
 - [ ] **1. :material-lock: Verriegelungen**
   - **Handyschlüssel einrichten:** In der Tesla App auf *Handyschlüssel einrichten* tippen und die Keycard kurz auf die Mittelkonsole legen.
@@ -18,8 +18,7 @@ Herzlichen Glückwunsch zum neuen Tesla! Dieser Guide führt dich Schritt für S
 
 - [ ] **2. :material-bluetooth: Bluetooth**
   - **Verbindung herstellen:** Den Verbindungsaufbau **immer im Bluetooth-Menü des Tesla** starten (*Fahrzeug > Bluetooth > Gerät hinzufügen*), sobald dein Handy aufgetaucht ist.
-  - **Kopplungscode:** Den 6-stelligen Code auf dem Smartphone vergleichen und bestätigen.
-  - **Standardgerät festlegen:** Das eigene Handy als *Priorisiertes Gerät* markieren.
+  - **Code & Priorität:** 6-stelligen Code bestätigen und eigenes Handy als *Priorisiertes Gerät* markieren.
   
 !!! tip "Troubleshooting bei Scan-Problemen:"
     - **iPhone:** Bluetooth-Einstellungen explizit öffnen.
@@ -27,28 +26,23 @@ Herzlichen Glückwunsch zum neuen Tesla! Dieser Guide führt dich Schritt für S
     - *Fehlgeschlagene Verbindung:* Vorgang erneut starten (mehrere Versuche).
   
 - [ ] **3. :material-car-seat: Sitz, Spiegel & Lenkrad**
-  - Sitz, Spiegel & Lenkrad einstellen und im Profil **speichern** (Pop-up oben nicht vergessen!).
+  - Position einstellen und oben im Pop-up auf **Speichern** tippen.
 
 - [ ] **4. :material-white-balance-sunny: Licht & Scheibenwischer**
-  - **Automatik prüfen:** Scheinwerfer auf `AUTO`, Scheibenwischer auf `AUTO` stellen.
-  - **Waschanlagenmodus:** Kurz zeigen - sperrt Ladeklappe, Wischer und Fenster.
+  - Scheinwerfer auf `AUTO`, Scheibenwischer auf `AUTO` kontrollieren.
   
 !!! info "Waschanlagenmodus"
-    Hilfreich bei allen Arbeiten am Auto außen, Waschanlagen und essenziell für automatische Waschstraßen, die das Auto ziehen.
+    Sperrt Ladeklappe, Wischer und Fenster. Für automatische Waschstraßen mit Zugband dort zusätzlich **„Freies Rollen“** aktivieren (entspricht dem Leerlauf `N` beim Schaltwagen).
 
 - [ ] **5. :material-alert-circle-outline: Sicherheit**
-  - **Wächter-Modus** nach Wunsch aktivieren.
+  - **Wächter-Modus** nach Wunsch aktivieren *(verbraucht beim Parken ca. 4–8 % Akku/Tag, stoppt unter 20 %)*.
   - **Dashcam** auf `AUTO` und `Beim Hupen` stellen (USB-Stick ist bei Auslieferung bereits eingesteckt.)
   
-!!! info "Akkuverbrauch Wächter-Modus"
-    Der Wächter-Modus verbraucht beim Parken ca. 5–7 % Akku pro Tag und schaltet sich unter 20 % Akkustand automatisch ab.
-
 - [ ] **6. :material-car: Frunk, :material-car-back: Heckklappe & :material-ev-plug-type2: Ladeklappe**
-  - **Kofferraum:** Öffnen und Stopp-Funktion sowie Einstellung der Öffnungshöhe zeigen. Einstellen und durch Drücken und Halten der Taste speichern bis ein Signalton ertönt (Am Display bestätigen ob das nur für diesen Standort gelten soll).
-  - **Frunk schließen:** Mit beiden Handflächen links und rechts neben dem Tesla-Emblem sanft herunterdrücken.
-  - **Inhalt kontrollieren:** Warndreieck, Verbandskasten, Warnweste und Ladekabel prüfen.
+  - **Lieferumfang:** Warndreieck, Verbandskasten, Warnweste und Typ-2-Ladekabel sowie ggf. **Anhängerkupplung (AHK)**.
+  - **Frunk:** Zum Schließen mit beiden Handflächen links und rechts neben dem Tesla-Emblem sanft herunterdrücken.
+  - **Heckklappe (insb. Model Y):** Elektrisches Öffnen, Stoppen und Speichern der Öffnungshöhe zeigen *(für niedrige Garagen: Klappe auf Wunschhöhe anhalten und Taste gedrückt halten, bis ein Signalton ertönt; am Display bestätigen, ob dies nur für diesen Standort gelten soll)*.
   - **Ladeklappe:** **Niemals manuell** zudrücken – sie schließt automatisch!
-
 
 - [ ] **7. :material-alert-outline: Notentriegelung (Sicherheitscheck)**
   - **Vordertüren:** Hebel direkt vor den Fensterschaltern nach oben ziehen.
@@ -58,14 +52,13 @@ Herzlichen Glückwunsch zum neuen Tesla! Dieser Guide führt dich Schritt für S
     Beim mechanischen Öffnen senkt sich die Seitenscheibe nicht automatisch ab – Scheibe oder Zierleiste können beschädigt werden.
 
 - [ ] **8. :material-lightning-bolt: Aufladen**
-  - **Ladelimit** einstellen: Täglich 80 % (bei NMC-Akkus). Bei LFP-Akkus (Standard Range) darf dauerhaft 100 % geladen werden.
+  - **Ladelimit** einstellen: Schau auf dem Lade-Bildschirm, was das Auto als empfohlenes Tageslimit anzeigt.
   - **Ladestrom** an diesem Standort: **`16 A`** für Ladesäulen und die meisten Wallboxen -> *entspricht 11 kW*
-  - **Zeitpläne** Geplantes Laden / Abfahrtszeit im Auto oder über die App einstellbar für Vorkonditionierung + Laden fertig zur gewünschten Zeit.
 
 - [ ] **9. :material-map-marker-path: Navigation & Supercharger-Demo**
   - **Zuhause-Adresse:** Unter Navigation „Zuhause“ eingeben und speichern (künftig durch kurzes Nach-Unten-Wischen auf der Navigationsleiste direkt aufrufbar).
-  - **Supercharger-Demo:** Ein Ziel eingeben (z. B. *"Supercharger Würzburg"* – keine genaue Adresse nötig).
-  - **Routenplanung:** Supercharger auf der Strecke anzeigen lassen und einen Stopp zur Probe hinzufügen (demonstriert Ladeplanung und Akku-Vorkonditionierung).
+  - **Ersten Supercharger-Stopp einplanen:** Über das Blitz-Symbol einen Supercharger auf dem Heimweg als Zwischenstopp hinzufügen (demonstriert die automatische Ladeplanung inkl. Akku-Vorkonditionierung).
+  - **Praxis-Tipp für die Heimfahrt:** Die ersten **150 km Supercharging sind ab Übergabe kostenlos** – ideal für einen entspannten Stopp nach den ersten Kilometern, um Sitz, Spiegel und Komfort-Einstellungen in Ruhe nachzujustieren.
 
 ---
 
@@ -89,7 +82,7 @@ Herzlichen Glückwunsch zum neuen Tesla! Dieser Guide führt dich Schritt für S
 - [ ] **12. :material-music: Audio Einstellungen & Quellen**
   - **Medien-Player:** Öffnen (App-Launcher oder Lautstärke-Leiste unten).
   - **Equalizer / Ton:** Bass, Mitten, Höhen, Subwoofer (bei Premium-Audio zusätzlich Immersive Sound).
-  - **Balance:** (Mittelpunkt des Sounds verschieben).
+  - **Balance:** Mittelpunkt des Sounds verschieben.
   - **Optionen:** Explicit Content, DJ-Commentary, Mobile Control erlauben.
 
 - [ ] **13. :material-monitor: Display** 
