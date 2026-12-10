@@ -142,7 +142,7 @@ Herzlichen Glückwunsch zum neuen Tesla! Dieser Guide führt dich Schritt für S
 
 | Eigenschaft | Details |
 | :--- | :--- |
-| **Version:** | `v1.2.1` (Stand: Dezember 2026) |
+| **Version:** | `v1.2.2` (Stand: Dezember 2026) |
 | **Herausgeber:** | TFF e.V. Supporter Team |
 | **Lizenz:** | [MIT License](https://opensource.org/licenses/MIT) – Frei nutzbar, anpassbar und weiterverwendbar. |
 | **Quellcode:** | Open Source auf GitHub |
