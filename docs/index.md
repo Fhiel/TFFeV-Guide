@@ -21,7 +21,7 @@ Herzlichen Glückwunsch zum neuen Tesla! Dieser Guide führt dich Schritt für S
   - **Code & Priorität:** 6-stelligen Code bestätigen und eigenes Handy als *Priorisiertes Gerät* markieren.
   
 !!! tip "Troubleshooting bei Scan-Problemen:"
-    - **iPhone:** Bluetooth-Einstellungen explizit öffnen.
+    - **iPhone:** Bluetooth-Einstellungen explizit öffnen, schon klappt es. *Bei Schlüssel-Fehler: Einstellungen - App - Tesla -> Berechtigung für Bluetooth EIN*
     - **Pixel:** Smartphone komplett neu starten.
     - *Fehlgeschlagene Verbindung:* Vorgang erneut starten (mehrere Versuche).
   
